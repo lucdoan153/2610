@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        ul ul li {
+            color: red;
+            line-height: 2em
+        }
+        ul ul li span {
+            color: black;
+        }
+    </style>
+</head>
+<body>
+
+  <!-- LSU Logo -->
+  <img src="https://www.csc.lsu.edu/~qywang/CS2610/LSU_logo.png" alt="LSU Logo">
+
+  <!-- About Section -->
+  <h1 style="color: green;">About</h1>
+
+  <p>
+    Welcome to the <b><u><span style="font-size: 1.5em;">Division of Computer Science and Engineering</span></u></b> at LSU!
+    The division resides in the newly formed School of Electrical Engineering
+    and Computer Science (EECS) in the <i><u><span style="font-size: 1.5em;">College of Engineering</span></u></i>.
+  </p>
+
+  <!-- Collaborators Section -->
+  <h2 style="color: green;">The location of our collaborators</h2>
+
+  <ul>
+    <li>USA
+      <ul>
+        <li><a href="https://www.meetup.com/girldevelopit/">New York</a></li>
+        <li><a href="https://www.meetup.com/girldevelopit/">Columbus</a></li>
+        <li><a href="https://www.meetup.com/girl-develop-it-austin/">Austin</a></li>
+        <li><a href="https://www.meetup.com/girl-develop-it-philadelphia/">Philly</a></li>
+      </ul>
+    </li>
+
+    <li>World
+      <ul>
+        <li><a href="https://www.meetup.com/girl-develop-it-ottawa/">Ottawa</a></li>
+        <li><a href="https://www.meetup.com/girldevelopit-sydney/">Sydney</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- Upcoming Classes Section -->
+  <h2 style="color: green;">Upcoming Classes</h2>
+
+  <table border="1">
+    <tr>
+      <th>Location</th>
+      <th>Topic</th>
+    </tr>
+    <tr>
+      <td style="border: 2px solid blue; color: blue; text-align: center;">New York</td>
+      <td style="border: 2px solid rgb(186, 29, 186); color: rgb(186, 29, 186); text-align: center;">JavaScript &amp; jQuery</td>
+    </tr>
+    <tr>
+      <td style="border: 2px solid blue; color: blue; text-align: center;">San Francisco</td>
+      <td style="border: 2px solid rgb(186, 29, 186); color: rgb(186, 29, 186); text-align: center;">HTML &amp; CSS</td>
+    </tr>
+  </table>
+
+  <br>
+
+    <h2 style="color: green;">Sign Up!</h2>
+
+  <form action="http://52.23.217.51:8080/FirstServlet/HelloWorldServlet" method="post">
+  <p>
+    <b style="color: red;">Name:</b>
+    <input type="text" name="name" style="background-color: lightblue;">
+  </p>
+
+  <p>
+    <b style="color: red;">Email:</b>
+    <input type="text" name="email" style="background-color: lightblue;">
+  </p>
+
+  <p>
+    <b style="color: red;">Location:</b>
+    <select name="location">
+      <option value="New York">New York</option>
+      <option value="San Francisco" selected>San Francisco</option>
+      <option value="Austin">Austin</option>
+    </select>
+  </p>
+
+  <fieldset style="border: 1px solid #ccc; width: 97%; padding: 5px 15px; margin-left: 10px;">
+    <legend style="color: red;"><b>Gender:</b></legend>
+    <b style="color: red;">Female</b>
+    <input type="radio" name="gender" value="female">
+    <b style="color: red;">Male</b>
+    <input type="radio" name="gender" value="male">
+  </fieldset>
+
+  <br>
+
+  <p><b style="color: red;">Experience:</b></p>
+
+  <p>
+    <textarea name="experience" rows="4" cols="40"></textarea>
+  </p>
+
+  <p>
+    <input type="submit" value="Sign Up">
+  </p>
+  </form>
+
+  <!-- Social Media Links -->
+  <a href="#" style="font-weight: bold; color: #6699cc;">Twitter</a> |
+  <a href="#" style="font-weight: bold;">Facebook</a> |
+  <a href="#" style="font-weight: bold;">Flickr</a>
+
+</body>
+</html>
